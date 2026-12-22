@@ -12,3 +12,7 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 3
+    # Pinned to the Home Assistant version under test; change it together with
+    # pytest-homeassistant-custom-component.
+    ignore:
+      - dependency-name: habluetooth
