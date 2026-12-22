@@ -6,5 +6,5 @@ pytest-homeassistant-custom-component==0.13.375
 # break the test harness (10.x removed `recover_adapter`).
 habluetooth==7.1.2
 pytest-cov==7.1.0
-ruff==0.17.7
+ruff==0.17.8
 mypy==2.4.1
